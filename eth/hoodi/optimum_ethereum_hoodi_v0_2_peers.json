@@ -6,7 +6,7 @@
 		"chain_id": "hoodi",
 		"version": "dev",
 		"commit_hash": "ffea940",
-		"last_seen": "2026-12-03T15:26:12.691937Z"
+		"last_seen": "2026-12-03T15:26:37.474353Z"
 	},
 	{
 		"gateway_id": "ag_90a4fcc6712fd3c55a9d56d46aa1164b",
@@ -15,6 +15,6 @@
 		"chain_id": "hoodi",
 		"version": "dev",
 		"commit_hash": "ffea940",
-		"last_seen": "2026-12-03T15:26:23.711287Z"
+		"last_seen": "2026-12-03T15:26:37.474353Z"
 	}
 ]
