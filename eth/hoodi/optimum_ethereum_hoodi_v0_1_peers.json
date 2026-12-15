@@ -24,7 +24,7 @@
 		"chain_id": "hoodi",
 		"version": "v1.1.1",
 		"commit_hash": "66e391d",
-		"last_seen": "2026-12-15T12:20:43.176332Z"
+		"last_seen": "2026-12-15T12:25:43.176724Z"
 	},
 	{
 		"gateway_id": "ag_9e28927727f69d6437236efe62e49082",
@@ -51,6 +51,6 @@
 		"chain_id": "hoodi",
 		"version": "v1.1.1",
 		"commit_hash": "66e391d",
-		"last_seen": "2026-12-15T12:20:43.176332Z"
+		"last_seen": "2026-12-15T12:25:45.352666Z"
 	}
 ]
