@@ -1,32 +1,5 @@
 [
 	{
-		"gateway_id": "ag_0cecde133f495b11962a17fb9c0efbc0",
-		"mump2p_addr": "{\"addrs\":[\"/ip4/80.249.120.248/tcp/33213\",\"/ip4/172.18.0.7/tcp/33213\"],\"peerID\":\"16Uiu2HAmTYpepnXdAn6Scp55DdSxoBLwuu7xCpAkotRusVknyKu5\"}",
-		"cluster_id": "optimum_ethereum_hoodi_v0_1",
-		"chain_id": "hoodi",
-		"version": "v1.3.2",
-		"commit_hash": "47f69a2",
-		"last_seen": "2026-12-15T11:25:14.72099Z"
-	},
-	{
-		"gateway_id": "ag_c78d14b8c6c6a2b519eaa149d35368ee",
-		"mump2p_addr": "{\"addrs\":[\"/ip4/188.34.137.173/tcp/44213\",\"/ip4/172.19.0.6/tcp/44213\"],\"peerID\":\"16Uiu2HAmJLiSh5Zv99A1LcEP2wScbJm3RiPWjGRyGVtwYJHzcLyq\"}",
-		"cluster_id": "optimum_ethereum_hoodi_v0_1",
-		"chain_id": "hoodi",
-		"version": "v1.1.1",
-		"commit_hash": "66e391d",
-		"last_seen": "2026-12-15T11:25:43.176687Z"
-	},
-	{
-		"gateway_id": "ag_9e28927727f69d6437236efe62e49082",
-		"mump2p_addr": "{\"addrs\":[\"/ip4/80.249.120.248/tcp/33213\",\"/ip4/172.18.0.4/tcp/33213\"],\"peerID\":\"16Uiu2HAmUfbr932M36kMJENoDjXw9ZkAZ7ZYZt5kospSLVAQrJce\"}",
-		"cluster_id": "optimum_ethereum_hoodi_v0_1",
-		"chain_id": "hoodi",
-		"version": "v1.3.2",
-		"commit_hash": "47f69a2",
-		"last_seen": "2026-12-15T11:25:43.176687Z"
-	},
-	{
 		"gateway_id": "ag_8711eac7a17aa82fc227a85da0a76674",
 		"mump2p_addr": "{\"addrs\":[\"/ip4/80.249.120.248/tcp/33213\",\"/ip4/172.18.0.2/tcp/33213\"],\"peerID\":\"16Uiu2HAmJD6NaKcj4W4XebzoEn5eKTKW6ckNJgKUaJrBFLkkEqyj\"}",
 		"cluster_id": "optimum_ethereum_hoodi_v0_1",
@@ -51,7 +24,7 @@
 		"chain_id": "hoodi",
 		"version": "v1.1.1",
 		"commit_hash": "66e391d",
-		"last_seen": "2026-12-15T11:25:43.176687Z"
+		"last_seen": "2026-12-15T11:26:47.01096Z"
 	},
 	{
 		"gateway_id": "ag_604cdcbfaab26553c26d3569fec6af1c",
@@ -60,6 +33,33 @@
 		"chain_id": "hoodi",
 		"version": "v1.3.0",
 		"commit_hash": "6d0f76e",
+		"last_seen": "2026-12-15T11:29:31.807016Z"
+	},
+	{
+		"gateway_id": "ag_0cecde133f495b11962a17fb9c0efbc0",
+		"mump2p_addr": "{\"addrs\":[\"/ip4/80.249.120.248/tcp/33213\",\"/ip4/172.18.0.7/tcp/33213\"],\"peerID\":\"16Uiu2HAmTYpepnXdAn6Scp55DdSxoBLwuu7xCpAkotRusVknyKu5\"}",
+		"cluster_id": "optimum_ethereum_hoodi_v0_1",
+		"chain_id": "hoodi",
+		"version": "v1.3.2",
+		"commit_hash": "47f69a2",
 		"last_seen": "2026-12-15T11:25:14.72099Z"
+	},
+	{
+		"gateway_id": "ag_c78d14b8c6c6a2b519eaa149d35368ee",
+		"mump2p_addr": "{\"addrs\":[\"/ip4/188.34.137.173/tcp/44213\",\"/ip4/172.19.0.6/tcp/44213\"],\"peerID\":\"16Uiu2HAmJLiSh5Zv99A1LcEP2wScbJm3RiPWjGRyGVtwYJHzcLyq\"}",
+		"cluster_id": "optimum_ethereum_hoodi_v0_1",
+		"chain_id": "hoodi",
+		"version": "v1.1.1",
+		"commit_hash": "66e391d",
+		"last_seen": "2026-12-15T11:26:47.01096Z"
+	},
+	{
+		"gateway_id": "ag_9e28927727f69d6437236efe62e49082",
+		"mump2p_addr": "{\"addrs\":[\"/ip4/80.249.120.248/tcp/33213\",\"/ip4/172.18.0.4/tcp/33213\"],\"peerID\":\"16Uiu2HAmUfbr932M36kMJENoDjXw9ZkAZ7ZYZt5kospSLVAQrJce\"}",
+		"cluster_id": "optimum_ethereum_hoodi_v0_1",
+		"chain_id": "hoodi",
+		"version": "v1.3.2",
+		"commit_hash": "47f69a2",
+		"last_seen": "2026-12-15T11:25:43.176687Z"
 	}
 ]
