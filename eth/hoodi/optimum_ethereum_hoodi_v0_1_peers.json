@@ -6,16 +6,7 @@
 		"chain_id": "hoodi",
 		"version": "v1.1.1",
 		"commit_hash": "66e391d",
-		"last_seen": "2026-12-15T13:26:47.009788Z"
-	},
-	{
-		"gateway_id": "ag_604cdcbfaab26553c26d3569fec6af1c",
-		"mump2p_addr": "{\"addrs\":[\"/ip4/165.154.245.245/tcp/33213\",\"/ip4/172.17.0.2/tcp/33213\"],\"peerID\":\"16Uiu2HAmDdV3hxyLB9AgPra6zTpoK7JeYb9rc71rH6WgfxZDE68k\"}",
-		"cluster_id": "optimum_ethereum_hoodi_v0_1",
-		"chain_id": "hoodi",
-		"version": "v1.3.0",
-		"commit_hash": "6d0f76e",
-		"last_seen": "2026-12-15T13:25:34.501221Z"
+		"last_seen": "2026-12-16T06:23:19.699392Z"
 	},
 	{
 		"gateway_id": "ag_c78d14b8c6c6a2b519eaa149d35368ee",
@@ -24,6 +15,6 @@
 		"chain_id": "hoodi",
 		"version": "v1.1.1",
 		"commit_hash": "66e391d",
-		"last_seen": "2026-12-15T13:26:18.857669Z"
+		"last_seen": "2026-12-16T06:25:14.720887Z"
 	}
 ]
